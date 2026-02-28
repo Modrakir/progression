@@ -1,0 +1,21 @@
+{
+  "name": "modrakir/progression",
+  "description": "Arithmetic Progression CLI Game",
+  "type": "project",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.0",
+    "wp-cli/php-cli-tools": "^0.11",
+    "ext-pdo_sqlite": "*"
+  },
+  "autoload": {
+    "files": [
+      "src/Model.php",
+      "src/View.php",
+      "src/Controller.php"
+    ]
+  },
+  "bin": [
+    "bin/progression"
+  ]
+}
